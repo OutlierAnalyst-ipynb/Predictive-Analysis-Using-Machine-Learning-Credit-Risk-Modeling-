@@ -16,8 +16,8 @@ Predictive Analysis Using Machine Learning/
 │
 ├── Dataset/
 │   ├── Cleaned/
-│   │   └── credit_risk_dataset.csv
-│   └── clean_credit_risk.csv
+│   │   └── clean_credit_risk.csv
+│   └── credit_risk_dataset.csv
 │
 ├── PPT & Report/
 │   ├── Predictive-Analysis-Using-Machine-Learning.pptx
